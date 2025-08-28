@@ -1,0 +1,26 @@
+{
+    "name": "abdo/websites",
+    "authors": [
+        {
+            "name": "abdokg4",
+            "email": "abdokg4@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/collections": "^12.26"
+    },
+    "autoload": {
+      "psr-4": {
+        "Core\\": "Core/",
+        "Http\\": "Http/"
+      }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0"
+    }
+}
